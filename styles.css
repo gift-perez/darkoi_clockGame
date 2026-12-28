@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; background: #fff; font-family: "Trebuchet MS", sans-serif; }
+body { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+button { cursor: pointer; font: inherit; }
+button:focus-visible { outline: 4px solid #ff9800; outline-offset: 3px; }
+#start { padding: 0; border: 0; background: none; line-height: 0; }
+#start img { width: 300px; height: 300px; }
+
+/* The stage is the artwork itself (1446 x 1087) and scales as a whole; cqw sizes follow it */
+#game { width: min(100vw, 1446px, calc(100vh * 1446 / 1087)); }
+#stage { position: relative; container-type: inline-size; }
+#clock { display: block; width: 100%; height: auto; touch-action: none; user-select: none; -webkit-user-select: none; }
+#replay { position: absolute; left: 4.7%; top: 4%; width: 7%; aspect-ratio: 1; border: 0; border-radius: 50%; background: transparent; }

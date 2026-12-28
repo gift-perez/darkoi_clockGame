@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set the clock</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<button id="start" aria-label="Start game"><img src="assets/start.png" alt="" width="300" height="300"></button>
+
+<main id="game" hidden>
+  <div id="stage">
+    <svg id="clock" viewBox="0 0 1446 1087" role="img" aria-label="Clock">
+      <image href="assets/background.png" width="1446" height="1087"/>
+      <g id="digits" fill="#c51208"></g>
+      <image id="minute" href="assets/minute.png"/>
+      <image id="hour" href="assets/hour.png"/>
+      <image href="assets/hub.png" x="682" y="508" width="84" height="84"/>
+    </svg>
+    <button id="replay" aria-label="Replay question"></button>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
